@@ -32,7 +32,6 @@ Uso IA, principalmente o **Claude** e o **ChatGPT**, como professor e par de pro
 | Projeto | O que é | Tecnologias |
 | --- | --- | --- |
 | [**YoutubeFactory**](https://github.com/DaviSebe/YoutubeFactory) | App desktop para organizar a produção de vídeos do YouTube e gerar Shorts e vídeos longos narrados por IA, com legendas animadas palavra por palavra. | Python, CustomTkinter, SQLite, edge-tts, ffmpeg, yt-dlp |
-| [**Lumina**](https://github.com/DaviSebe/Lumina) | RPG de ação para Roblox, feito majoritariamente por um agente de IA (Claude) e publicado como material de estudo. Uso para estudar arquitetura de jogos e fazer engenharia reversa do código. | Luau, Roblox Studio, Rojo, Python |
 
 ## 🛠️ Tecnologias
 
