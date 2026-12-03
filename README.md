@@ -10,7 +10,7 @@ Aprendo construindo projetos de verdade, com a IA como copiloto.
 [![E-mail](https://img.shields.io/badge/E--mail-daviescolar0%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daviescolar0@gmail.com)
 [![Discord](https://img.shields.io/badge/Discord-divinelittle-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/675031142952599614)
 
-### 💼 Aberto a oportunidades de estágio
+### 💼 Aberto a oportunidades de emprego e estágio
 
 </div>
 
